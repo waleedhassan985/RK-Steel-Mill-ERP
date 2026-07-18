@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter devices *)",
+      "Bash(flutter pub *)",
+      "Bash(python3 -m pytest -q tests/test_transactions_phase567.py::test_cancel_reverses_stock_and_ledger_postings tests/test_transactions_phase567.py::test_edit_is_blocked_on_posted_transaction tests/test_transactions_phase567.py::test_sales_list_filters_by_search_and_date)",
+      "Bash(python3 -m pytest -q)",
+      "Bash(flutter --version)",
+      "Bash(flutter analyze *)",
+      "Bash(python3 -m pytest -q tests/test_inventory_engine.py)",
+      "Bash(flutter test *)",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -o /dev/null -w \"backend health: %{http_code}\\\\n\" http://localhost:8000/api/v1/health)",
+      "Bash(curl -s -o /dev/null -w \"steel endpoint: %{http_code}\\\\n\" \"http://localhost:8000/api/v1/steel?status=all&page=1&size=10&sort_by=name&sort_order=asc\")",
+      "Bash(curl -sv \"http://localhost:8000/api/v1/steel?status=all&page=1&size=10&sort_by=name&sort_order=asc\")",
+      "Bash(curl -sv -X OPTIONS 'http://localhost:8000/api/v1/steel?status=all&page=1&size=10&sort_by=name&sort_order=asc' -H 'Origin: http://localhost:61861' -H 'Access-Control-Request-Method: GET' -H 'Access-Control-Request-Headers: authorization')",
+      "Bash(python3 -m alembic current)",
+      "Bash(python3 -m alembic history)"
+    ]
+  }
+}
